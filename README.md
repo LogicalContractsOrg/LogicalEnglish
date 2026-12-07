@@ -1,6 +1,6 @@
 # Logical English
 
-**This repository is no longer maintained. Please use instead [Logical English2](https://github.com/LogicalContracts/LogicalEnglish2/), a full and extended reimplementation of Logical English, and supporting [Logical Production Systems(https://github.com/LogicalContracts/lps2/)].**
+**This repository is no longer maintained. Please use instead [Logical English2](https://github.com/LogicalContractsOrg/LogicalEnglish2/), a full and extended reimplementation of Logical English, and supporting [Logical Production Systems](https://github.com/LogicalContractsOrg/lps2/).**
 
 [Logical English](https://github.com/LogicalContracts/LogicalEnglish2/), LE, is a controlled form of natural language that can be used for programming and knowledge representation. 
 
