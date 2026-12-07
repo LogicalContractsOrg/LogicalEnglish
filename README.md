@@ -1,6 +1,8 @@
 # Logical English
 
-[Logical English](https://github.com/LogicalContracts/LogicalEnglish/), LE, is a controlled form of natural language that can be used for programming and knowledge representation. 
+**This repository is no longer maintained. Please use instead [Logical English2](https://github.com/LogicalContracts/LogicalEnglish2/), a full and extended reimplementation of Logical English, and supporting [Logical Production Systems(https://github.com/LogicalContracts/lps2/)].**
+
+[Logical English](https://github.com/LogicalContracts/LogicalEnglish2/), LE, is a controlled form of natural language that can be used for programming and knowledge representation. 
 
 It can also be regarded as syntactic sugar for Prolog, even though there is no exact match between existing Prolog implementations and LE. We are still searching for the best and more natural expressions for some critical concepts in knowledge representations, such as types, functions and composite terms in general.
 
